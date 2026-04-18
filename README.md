@@ -131,12 +131,6 @@ llvmpipe / Mesa              ← software OpenGL renderer (no GPU needed)
 Xvfb / Display               ← virtual or real X11 display
 ```
 
-## Tested Games
-
-| Game | Status | Notes |
-|------|--------|-------|
-| Hamsterball (2004) | ✅ Works | Title screen renders, menus functional. Gameplay slow due to llvmpipe. |
-| *Your game here?* | | PRs welcome! |
 
 ## Performance
 
